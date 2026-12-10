@@ -1,5 +1,13 @@
 [
   {
+    "version": "2.3.1+26.3",
+    "channel": "release",
+    "data": 11,
+    "java": 25,
+    "minecraft": "26.3",
+    "url": "https://github.com/Mego/NeoForgeAP/releases/download/v2.3.1/aprandomizer-2.3.1-26.3.jar"
+  },
+  {
     "version": "2.3.0+26.3",
     "channel": "release",
     "data": 11,
